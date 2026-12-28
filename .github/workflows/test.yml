@@ -1,0 +1,18 @@
+name: test
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile simulation scripts
+        run: python -m py_compile 仿真/sim.py 仿真/sim2.py
+      - name: Docs present
+        run: |
+          test -f 规则书/"《贴贴病毒》规则书-v0.2.md"
+          test -f 规则书/"《阻断七十二小时》规则书-v2.2.md"
