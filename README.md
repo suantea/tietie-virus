@@ -73,3 +73,17 @@ python3 sim2.py --suite v22 --runs 50000  # 加大样本量
 - 真人 playtest 是定稿后最后一步：仿真能给出机制层骨架，但真实玩家的投票协调度、新手对公示表的理解，只有真人局能测
 
 > 本仓库内容为原创桌游设计作品。规则书与文档由 AI 辅助整理，经多轮仿真验证。
+
+---
+
+## 更多作品
+
+本仓库是 [suantea 作品集](https://suantea.github.io/portfolio/) 的一部分。
+
+- [ai-doc-kit](https://github.com/suantea/ai-doc-kit) · 长文档三层拆解 + PDF 拆页
+- [meeting-minutes-kit](https://github.com/suantea/meeting-minutes-kit) · 会议纪要三层提炼
+- [file-organizer](https://github.com/suantea/file-organizer) · 文件自动归档（可撤销）
+- [writing-checklist](https://github.com/suantea/writing-checklist) · AI 写作自检清单 + 体检脚本
+- [ai-tool-guide](https://github.com/suantea/ai-tool-guide) · AI 工具选型对照表
+
+> 全部作品免费开源（MIT）。
