@@ -1,5 +1,7 @@
 # 《贴贴病毒》与《阻断七十二小时》
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Type](https://img.shields.io/badge/type-board--game-7c5cff.svg) ![Balance](https://img.shields.io/badge/balance-Monte%20Carlo-c88a2e.svg)
+
 一款关于 **HIV 防护与流行病学调查** 的社交推理桌游。两个规则版本同步公开：
 
 - **《贴贴病毒》v0.2**：最新迭代版本，主题为「接触追踪 + 密接管理」
